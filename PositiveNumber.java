@@ -1,0 +1,16 @@
+package com.codegnan.controlstatements;
+
+import java.util.Scanner;
+
+public class PositiveNumber {
+	public static void main(String[] args) {
+	Scanner scanner=new Scanner(System.in);
+	int num=scanner.nextInt();
+	if (num>0) {
+		System.out.println("number:"+num+ "is positive");
+	}else {
+		System.out.println("number:"+num+ "is negative");
+	}
+	}
+}
+		
